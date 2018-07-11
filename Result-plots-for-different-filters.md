@@ -4,5 +4,5 @@ Original (no filter):
 With sobel edge filter:
 ![sobel fiter](https://github.com/martynwinn/map-recognition/blob/master/plots/sobel.png)
 
-With canny edge filter (sigma=2):file:///home/elizaveta/Documents/map-recognition-master/plots/original.png
+With canny edge filter (sigma=2):
 ![canny filter](https://github.com/martynwinn/map-recognition/blob/master/plots/canny.png)
