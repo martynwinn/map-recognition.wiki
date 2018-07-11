@@ -1,8 +1,8 @@
 Original (no filter):
-![Original](file:///home/elizaveta/Documents/map-recognition-master/plots/original.png)
+![Original](https://github.com/martynwinn/map-recognition/blob/master/plots/original.png)
 
 With sobel edge filter:
-![sobel fiter](file:///home/elizaveta/Documents/map-recognition-master/plots/sobel.png)
+![sobel fiter](https://github.com/martynwinn/map-recognition/blob/master/plots/sobel.png)
 
-With canny edge filter (sigma=2):
-![canny filter](file:///home/elizaveta/Documents/map-recognition-master/plots/canny.png)
+With canny edge filter (sigma=2):file:///home/elizaveta/Documents/map-recognition-master/plots/original.png
+![canny filter](https://github.com/martynwinn/map-recognition/blob/master/plots/canny.png)
