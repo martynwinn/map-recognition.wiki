@@ -18,6 +18,7 @@ There are several stages to the procedure, each of which we can look to improve:
 
 * Different model architectures e.g. more layers
 * Vary hyper-parameters e.g. kernel_size of convolution window
+* Can Bayesian Optimization be used to optimise architecture and hyperparameters?
 
 ## Results analysis
 
